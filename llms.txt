@@ -13,7 +13,6 @@
 - [EASA Coaching for South India](https://vajraaviation.com/easa-coaching-south-india): EASA Part 66 coaching for students from Tamil Nadu, Coimbatore, Chennai & South India. Weekend batches available.
 
 - [DGCA AME Ground Classes](https://vajraaviation.com/course-dgca-ame): Aircraft Maintenance Engineer ground training for the DGCA AME exams, following the DGCA syllabus.
-- [Cabin Crew Training](https://vajraaviation.com/course-cabin-crew): Professional cabin crew certification course with grooming, safety, and service training.
 - [Flight Dispatcher Course](https://vajraaviation.com/course-flight-dispatcher): Flight Operations Assistant (Flight Dispatcher) training for the DGCA exams. 9 months: 6 months ground training plus 3 months practical training.
 - [Radio Telephony (RT)](https://vajraaviation.com/course-radio-telephony): DGCA RT licence preparation course.
 - [Ground Staff Training](https://vajraaviation.com/course-ground-staff): Airport ground handling and passenger services training.
@@ -28,7 +27,6 @@
 - [EASA Part 66 B1 vs B2](https://vajraaviation.com/blog-easa-b1-vs-b2-guide): Comparison of mechanical vs avionics maintenance licences.
 - [DGCA AME vs EASA Part 66](https://vajraaviation.com/blog-dgca-ame-vs-easa-part-66): Which aircraft maintenance licence is right for you?
 - [DGCA Ground School Exams Guide](https://vajraaviation.com/blog-dgca-ground-school-exams): Complete preparation guide for DGCA pilot examinations.
-- [Cabin Crew Training in India](https://vajraaviation.com/blog-cabin-crew-training-india): How to become cabin crew — eligibility, training, airlines.
 - [CPL Ground School Complete Guide](https://vajraaviation.com/blog-cpl-ground-school-guide): Everything about CPL ground school in Bangalore.
 - [DGCA AME Training Guide](https://vajraaviation.com/blog-dgca-ame-training-guide): Aircraft Maintenance Engineer career guide in India.
 - [Flight Dispatcher Career Guide](https://vajraaviation.com/blog-flight-dispatcher-career): How to become a flight dispatcher in India — salary, scope.
@@ -51,5 +49,5 @@
 - Placements: 100% placement assistance (not a job guarantee)
 - Vajra Aviation Exam App: developed in-house; students use it to practise mock exams for DGCA CPL and ATPL theory papers and EASA Part-66 module exams
 - Faculty: Ex-Indian Air Force officers
-- Courses: CPL, Hybrid CPL (ground + flying with Flyola), ATPL, EASA Part 66 B1/B2, DGCA AME, Cabin Crew, Flight Dispatcher, RT, Ground Staff, Airline Ticketing
+- Courses: CPL, Hybrid CPL (ground + flying with Flyola), ATPL, EASA Part 66 B1/B2, DGCA AME, Flight Dispatcher, RT, Ground Staff, Airline Ticketing
 - Contact: +91-6364919234 | info@vajraaviation.com

@@ -37,6 +37,10 @@ RewriteRule ^author/.*$ /about [R=301,L]
 
 # ── DUPLICATE BLOG REDIRECT (must be before .html rewrite) ──
 RewriteRule ^blog-easa-part-66-b1-vs-b2(\.html)?/?$ /blog-easa-b1-vs-b2-guide [R=301,L]
+# ── CABIN CREW REMOVED (course not offered) ──
+RewriteRule ^course-cabin-crew(\.html)?/?$ /courses [R=301,L]
+RewriteRule ^cabin-crew-training-bangalore(\.html)?/?$ /courses [R=301,L]
+RewriteRule ^blog-cabin-crew-training-india(\.html)?/?$ /blog [R=301,L]
 
 # ── BLOCK INTERNAL / DEV FILES ─────────────────────────────
 RewriteRule \.(py|md|bak|toml|pkl|sh|zip)$ - [F,L,NC]
