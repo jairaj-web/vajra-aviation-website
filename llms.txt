@@ -1,26 +1,26 @@
 # Vajra Aviation Private Limited
-> Premier aviation training institute in Bangalore, India. Founded 2014 by Ex-Indian Air Force officers. ISO 9001:2015 certified. India's only EASA-approved partner with Aviotrace Swiss.
+> Aviation training institute in Bangalore, India. Founded 2014 by Ex-Indian Air Force officers. ISO 9001:2015 certified. Represents Aviotrace Swiss in India and is authorised by Aviotrace Swiss as an EASA Part-66 training centre in India.
 
 ## About
-- [About Vajra Aviation](https://vajraaviation.com/about): Founded by Ex-IAF officers with 20+ years of aviation experience. ISO 9001:2015 certified institute offering DGCA-approved courses since 2014.
+- [About Vajra Aviation](https://vajraaviation.com/about): Founded by Ex-IAF officers with 20+ years of aviation experience. ISO 9001:2015 certified institute (certification valid until 20 November 2028) offering ground training for DGCA and EASA Part-66 exams since 2014. 500+ students trained.
 
 ## Courses
-- [CPL Ground School](https://vajraaviation.com/course-cpl): DGCA-approved Commercial Pilot Licence ground school in Bangalore. Covers all 7 DGCA subjects.
+- [CPL Ground School](https://vajraaviation.com/course-cpl): 6 months of ground training and preparation for the DGCA CPL theory exams in Bangalore. Covers all 7 DGCA subjects. 93% overall CPL pass rate, with most students clearing their DGCA papers on the first attempt.
 - [Hybrid CPL Course](https://vajraaviation.com/course-hybrid-cpl): 6 months (750 hrs) DGCA ground training at Vajra Aviation, Bangalore, then ~12 months (200 flying hrs) at Flyola Aviation Academy. ~18 months total.
-- [ATPL Ground School](https://vajraaviation.com/course-atpl): Airline Transport Pilot Licence theory training for experienced pilots.
-- [EASA Part 66 (B1 & B2)](https://vajraaviation.com/course-easa-part-66): Only institute in India with Aviotrace Swiss EASA-approved partnership. B1.1 (mechanical) and B2 (avionics) licences.
-- [EASA Part 66 Exam Coaching Bangalore](https://vajraaviation.com/easa-exam-coaching-bangalore): Module-wise EASA B1 & B2 exam coaching in Bangalore. MCQ practice, mock tests, Ex-IAF instructors. Aviotrace Swiss partner.
+- [ATPL Ground School](https://vajraaviation.com/course-atpl): 6 months of ground training and preparation for the DGCA ATPL theory exams, for experienced pilots.
+- [EASA Part 66 (B1 & B2)](https://vajraaviation.com/course-easa-part-66): Vajra Aviation Private Limited represents Aviotrace Swiss in India and is authorised by Aviotrace Swiss as an EASA Part-66 training centre in India. B1.1 (mechanical) and B2 (avionics) licences. 300+ EASA Part-66 module passes.
+- [EASA Part 66 Exam Coaching Bangalore](https://vajraaviation.com/easa-exam-coaching-bangalore): Module-wise EASA B1 & B2 exam coaching in Bangalore. MCQ practice, mock tests, Ex-IAF instructors. Aviotrace Swiss authorised EASA Part-66 training centre.
 - [EASA Coaching for South India](https://vajraaviation.com/easa-coaching-south-india): EASA Part 66 coaching for students from Tamil Nadu, Coimbatore, Chennai & South India. Weekend batches available.
 
-- [DGCA AME Ground Classes](https://vajraaviation.com/course-dgca-ame): Aircraft Maintenance Engineer ground training approved by DGCA India.
+- [DGCA AME Ground Classes](https://vajraaviation.com/course-dgca-ame): Aircraft Maintenance Engineer ground training for the DGCA AME exams, following the DGCA syllabus.
 - [Cabin Crew Training](https://vajraaviation.com/course-cabin-crew): Professional cabin crew certification course with grooming, safety, and service training.
-- [Flight Dispatcher Course](https://vajraaviation.com/course-flight-dispatcher): DGCA-approved flight operations officer (FOO) training.
+- [Flight Dispatcher Course](https://vajraaviation.com/course-flight-dispatcher): Flight Operations Assistant (Flight Dispatcher) training for the DGCA exams. 9 months: 6 months ground training plus 3 months practical training.
 - [Radio Telephony (RT)](https://vajraaviation.com/course-radio-telephony): DGCA RT licence preparation course.
 - [Ground Staff Training](https://vajraaviation.com/course-ground-staff): Airport ground handling and passenger services training.
 - [Airline Ticketing (GDS)](https://vajraaviation.com/course-airline-ticketing): Amadeus/Galileo GDS ticketing and reservation training.
 
 ## Facilities & Faculty
-- [Faculty](https://vajraaviation.com/facility-faculty): Instructors include Ex-IAF Wing Commander and senior DGCA-licensed professionals.
+- [Faculty](https://vajraaviation.com/facility-faculty): Instructors include Ex-IAF Wing Commander and experienced aviation professionals.
 - [Classroom](https://vajraaviation.com/facility-classroom): Modern air-conditioned classrooms with aviation simulators in Bangalore.
 
 ## Blog / Knowledge Base
@@ -38,14 +38,18 @@
 ## Contact & Location
 - [Contact](https://vajraaviation.com/contact): NO.95, Third Floor, G R Arcade, Sector-C, Amrutha Nagar, Bangalore, Karnataka 560092. Phone: +91-6364919234. Email: info@vajraaviation.com.
 - [FAQ](https://vajraaviation.com/faq): Common questions about admissions, eligibility, fees, and courses.
-- [Placements](https://vajraaviation.com/placements): Placement assistance and alumni success stories.
+- [Placements](https://vajraaviation.com/placements): 100% placement assistance and alumni success stories.
 
 ## Key Facts
 - Founded: 2014
 - Location: Bangalore, Karnataka, India
-- Certification: ISO 9001:2015
-- Regulatory approval: DGCA India
-- International partnership: Aviotrace Swiss (EASA-approved, Switzerland)
+- Certification: ISO 9001:2015 (valid until 20 November 2028)
+- DGCA: ground training and preparation for DGCA CPL and ATPL theory examinations, plus training for other DGCA exams (AME, Flight Operations Assistant, RT). Vajra Aviation does not hold a DGCA approval; flying training for CPL is done through Vajra's tie-up with FlyOla Aviation Academy.
+- EASA: represents Aviotrace Swiss (an EASA Part-147 approved organisation in Switzerland) in India and is authorised by Aviotrace Swiss as an EASA Part-66 training centre in India
+- Course durations: CPL ground training 6 months; complete CPL programme 18 months (6 months ground training at Vajra + 12 months flying training with FlyOla Aviation Academy); ATPL ground training 6 months; Flight Operations Assistant (Flight Dispatcher) 9 months (6 months ground + 3 months practical)
+- Results: 500+ students trained; 300+ EASA Part-66 module passes; 93% overall CPL pass rate, with most students clearing their DGCA papers on the first attempt
+- Placements: 100% placement assistance (not a job guarantee)
+- Vajra Aviation Exam App: developed in-house; students use it to practise mock exams for DGCA CPL and ATPL theory papers and EASA Part-66 module exams
 - Faculty: Ex-Indian Air Force officers
 - Courses: CPL, Hybrid CPL (ground + flying with Flyola), ATPL, EASA Part 66 B1/B2, DGCA AME, Cabin Crew, Flight Dispatcher, RT, Ground Staff, Airline Ticketing
 - Contact: +91-6364919234 | info@vajraaviation.com
