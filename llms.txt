@@ -1,8 +1,8 @@
 # Vajra Aviation Private Limited
-> Aviation training institute in Bangalore, India. Founded 2014 by Ex-Indian Air Force officers. ISO 9001:2015 certified. Represents Aviotrace Swiss in India and is authorised by Aviotrace Swiss as an EASA Part-66 training centre in India.
+> Aviation training institute in Bangalore, India. Founded 2024 by Ex-Indian Air Force officers. ISO 9001:2015 certified. Represents Aviotrace Swiss in India and is authorised by Aviotrace Swiss as an EASA Part-66 training centre in India.
 
 ## About
-- [About Vajra Aviation](https://vajraaviation.com/about): Founded by Ex-IAF officers with 20+ years of aviation experience. ISO 9001:2015 certified institute (certification valid until 20 November 2028) offering ground training for DGCA and EASA Part-66 exams since 2014. 500+ students trained.
+- [About Vajra Aviation](https://vajraaviation.com/about): Founded by Ex-IAF officers with 20+ years of aviation experience. ISO 9001:2015 certified institute (certification valid until 20 November 2028) offering ground training for DGCA and EASA Part-66 exams since 2024. 500+ students trained.
 
 ## Courses
 - [CPL Ground School](https://vajraaviation.com/course-cpl): 6 months of ground training and preparation for the DGCA CPL theory exams in Bangalore. Covers all 7 DGCA subjects. 93% overall CPL pass rate, with most students clearing their DGCA papers on the first attempt.
@@ -41,12 +41,12 @@
 - [Placements](https://vajraaviation.com/placements): 100% placement assistance and alumni success stories.
 
 ## Key Facts
-- Founded: 2014
+- Founded: 2024
 - Location: Bangalore, Karnataka, India
 - Certification: ISO 9001:2015 (valid until 20 November 2028)
-- DGCA: ground training and preparation for DGCA CPL and ATPL theory examinations, plus training for other DGCA exams (AME, Flight Operations Assistant, RT). Vajra Aviation does not hold a DGCA approval; flying training for CPL is done through Vajra's tie-up with FlyOla Aviation Academy.
+- DGCA: ground training and preparation for DGCA CPL and ATPL theory examinations, plus training for other DGCA exams (AME, Flight Operations Assistant, RT). Vajra Aviation does not hold a DGCA approval; flying training for CPL is done through Vajra's tie-up with Flyola Aviation Academy.
 - EASA: represents Aviotrace Swiss (an EASA Part-147 approved organisation in Switzerland) in India and is authorised by Aviotrace Swiss as an EASA Part-66 training centre in India
-- Course durations: CPL ground training 6 months; complete CPL programme 18 months (6 months ground training at Vajra + 12 months flying training with FlyOla Aviation Academy); ATPL ground training 6 months; Flight Operations Assistant (Flight Dispatcher) 9 months (6 months ground + 3 months practical)
+- Course durations: CPL ground training 6 months; complete CPL programme 18 months (6 months ground training at Vajra + 12 months flying training with Flyola Aviation Academy); ATPL ground training 6 months; Flight Operations Assistant (Flight Dispatcher) 9 months (6 months ground + 3 months practical)
 - Results: 500+ students trained; 300+ EASA Part-66 module passes; 93% overall CPL pass rate, with most students clearing their DGCA papers on the first attempt
 - Placements: 100% placement assistance (not a job guarantee)
 - Vajra Aviation Exam App: developed in-house; students use it to practise mock exams for DGCA CPL and ATPL theory papers and EASA Part-66 module exams
