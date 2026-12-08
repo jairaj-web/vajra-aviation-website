@@ -23,6 +23,7 @@
 - [Classroom](https://vajraaviation.com/facility-classroom): Modern air-conditioned classrooms with aviation simulators in Bangalore.
 
 ## Blog / Knowledge Base
+- [EASA Part 66 Modules List](https://vajraaviation.com/blog-easa-part-66-modules-list): All modules M1–M17 explained, modules per category (B1.1: M1–M10, M11A, M15, M17A; B2: M1–M10, M13, M14), pass mark 75%.
 - [Study Aviation in Bangalore from Kerala](https://vajraaviation.com/blog-study-aviation-bangalore-from-kerala): Fees, travel, PG costs and course options for students from Kochi, Thiruvananthapuram and Kozhikode (classes are in person in Bangalore).
 - [Study Aviation in Bangalore from Chennai](https://vajraaviation.com/blog-study-aviation-bangalore-from-chennai): Fees, travel, PG costs and course options for students from Chennai, Coimbatore and Tamil Nadu (classes are in person in Bangalore).
 - [Study Aviation in Bangalore from Hyderabad](https://vajraaviation.com/blog-study-aviation-bangalore-from-hyderabad): Fees, travel, PG costs and course options for students from Hyderabad, Telangana and Andhra Pradesh (classes are in person in Bangalore).
