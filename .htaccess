@@ -7,13 +7,14 @@ RewriteEngine On
 # Force index.html before index.php (prevents WordPress from intercepting homepage)
 DirectoryIndex index.html index.php
 
-# Force HTTPS
-RewriteCond %{HTTPS} off
-RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
-
-# Remove www (canonical domain)
+# Force HTTPS + remove www in ONE redirect (canonical: https://vajraaviation.com)
+RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\.vajraaviation\.com [NC]
-RewriteRule ^(.*)$ https://vajraaviation.com/$1 [L,R=301]
+RewriteRule ^(.*)$ https://vajraaviation.com%{REQUEST_URI} [L,R=301]
+
+# Homepage duplicates: /index and /index.html -> / (THE_REQUEST avoids DirectoryIndex loop)
+RewriteCond %{THE_REQUEST} \s/+index(\.html)?[\s?] [NC]
+RewriteRule ^ / [R=301,L]
 
 # ── LITESPEED CACHE CONTROL ────────────────────────────────
 # LiteSpeed caching handled by mod_expires and mod_headers below
