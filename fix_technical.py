@@ -131,7 +131,7 @@ for fname in missing_partners:
         # Insert before closing div of footer contact column
         # Find the footer-contact-item for clock/hours, insert after it
         new = re.sub(
-            r'(<div class="footer-contact-item"><i class="fas fa-clock"></i><span>Mon[^<]*</span></div>)',
+            r'(<div class="footer-contact-item"><i class="fas fa-clock"></i><span>Mon[^<]*(?:<br />Sat[^<]*)?</span></div>)',
             r'\1' + '\n' + PARTNERS_HTML,
             txt
         )

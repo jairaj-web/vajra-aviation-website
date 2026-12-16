@@ -51,7 +51,7 @@
         {
           "@type": "Question",
           "name": "Does Vajra Aviation offer cabin crew training?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. Vajra Aviation focuses on technical aviation training: CPL and ATPL ground training, EASA Part 66, DGCA AME coaching, Flight Operations Assistant and Radio Telephony. For cabin crew training, compare institutes that specialise in it." }
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Vajra Aviation focuses on technical aviation training: CPL and ATPL ground training, EASA Part 66, DGCA AME coaching, Flight Operations Officer and Radio Telephony. For cabin crew training, compare institutes that specialise in it." }
         }
       ]
     }

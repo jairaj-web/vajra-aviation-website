@@ -2,3 +2,9 @@
 /faculty.html     /facility-faculty.html    301
 /classroom        /facility-classroom.html  301
 /classroom.html   /facility-classroom.html  301
+
+# Retired CPL flyers contain outdated contact numbers.
+/images/promo-cpl-flyer.jpg      /404.html  404!
+/images/promo-cpl-flyer-v2.jpg   /404.html  404!
+/images/promo-cpl-flyer-v3.jpg   /404.html  404!
+/images/promo-cpl-flyer-v3.webp  /404.html  404!

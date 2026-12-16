@@ -49,10 +49,9 @@ STANDARD_FOOTER = '''<!-- ===== FOOTER ===== -->
         <h4 class="footer-heading">Contact Us</h4>
         <div class="footer-contact-item"><i class="fas fa-phone"></i><a href="tel:+916364919234">6364919234 (Admissions)</a></div>
         <div class="footer-contact-item"><i class="fab fa-whatsapp"></i><a href="https://wa.me/916364919234" target="_blank">6364919234 (WhatsApp)</a></div>
-        <div class="footer-contact-item"><i class="fas fa-phone"></i><a href="tel:+919840920090">9840920090</a></div>
         <div class="footer-contact-item"><i class="fas fa-envelope"></i><a href="mailto:info@vajraaviation.com">info@vajraaviation.com</a></div>
         <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>NO.95, Third Floor, G R Arcade, Sector-C, Amrutha Nagar, Amruthalli, Bangalore – 560092</span></div>
-        <div class="footer-contact-item"><i class="fas fa-clock"></i><span>Mon–Sat: 9:00 AM – 6:00 PM</span></div>
+        <div class="footer-contact-item"><i class="fas fa-clock"></i><span>Mon–Fri: 9:30 AM–5 PM<br />Sat: 9:30 AM–1:30 PM</span></div>
         <div style="margin-top:16px;">
           <h4 class="footer-heading">Our Partners</h4>
           <ul class="footer-links">

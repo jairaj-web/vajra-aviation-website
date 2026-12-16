@@ -97,7 +97,7 @@ Key:
 | CPL / ATPL ground school (DGCA theory prep) | ✅ | ✅ [verify] | ✅ [verify] | ✅ [verify] | ❌ [verify] |
 | EASA Part 66 (B1.1 / B1.3 / B2) | ✅ Aviotrace Swiss authorised centre | NPS | NPS | NPS | NPS |
 | DGCA AME exam coaching | ✅ | NPS | ✅ [verify] | NPS | ❌ [verify] |
-| Flight Operations Assistant | ✅ 9 months | NPS | [verify] | NPS | NPS |
+| Flight Operations Officer | ✅ 8 months | NPS | [verify] | NPS | NPS |
 | Cabin crew / air hostess | ❌ Not offered | ✅ [verify] | ✅ [verify] | NPS | ✅ [verify] |
 | Airline ticketing | Starting soon | NPS | NPS | NPS | ✅ [verify] |
 | Ex-IAF faculty | ✅ | NPS | NPS | NPS | NPS |
@@ -122,7 +122,7 @@ Priority is based on GSC evidence (demand Vajra already sees) and how honestly V
 | **B** | **Pilot training institutes in Bangalore with fees** (a section on /compare-…, not a new URL) | top 10 pilot training institute in bangalore with fees (≈300 impr. across 3 pages, pos. 4.8–9.2) | Strong demand, already top 10 | Needs Vajra's fees from the client and competitor fees from public pages. **Blocked until the fees exist.** |
 | **B** | /blog-atpl-vs-cpl-ground-school snippet rewrite | cpl vs atpl, difference between cpl and atpl | 281 impr., pos. 15.8 | Title/meta rewrite + an answer box in the first 60 words |
 | **B** | /blog-dgca-ame-vs-easa-part-66 snippet rewrite | dgca ame vs easa, easa vs dgca licence | 146 impr., pos. 19.3 | Same as above |
-| **C** | New page: **Flight Dispatcher vs Pilot vs ATC: which career?** | flight dispatcher vs pilot, flight dispatcher vs atc | No GSC data yet (new topic). Supports the FOA course (9 months). | Comparison table: eligibility, duration, cost band, salary band, DGCA licence |
+| **C** | New page: **Flight Dispatcher vs Pilot vs ATC: which career?** | flight dispatcher vs pilot, flight dispatcher vs atc | No GSC data yet (new topic). Supports the FOO course (8 months). | Comparison table: eligibility, duration, cost band, salary band, DGCA licence |
 | **C** | Merge /compare-easa-part-66-india into the B1/B2 guide + /easa-exam-coaching-bangalore | best part 66 training providers (pos. 15.8) | Only 50 impr. Overlaps the pending /easa-part-147-training decision. | 301 after merging the content |
 
 Not recommended:
@@ -188,7 +188,7 @@ The file is `comparison-schema.json`.
 
 ## 8. What to ask the client before publishing the rework
 
-1. Course fees (CPL, ATPL, EASA, AME, FOA, Ticketing), so the fees section can go live.
+1. Course fees (CPL, ATPL, EASA, AME, FOO, Ticketing), so the fees section can go live.
 2. Is "IATA authorised via partner" true? If so, who is the partner?
 3. How many countries does the EASA licence pathway cover? (The current site says 36.)
 4. Permission to cite named competitors. Alternatively, keep only institutes whose details can be sourced from their own sites.
